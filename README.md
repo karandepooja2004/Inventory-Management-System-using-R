@@ -28,17 +28,6 @@ It allows users to **add, delete, update, search, and display inventory items** 
 
 ---
 
-## 📂 Project Structure
-
-```
-inventory-management-system/
-│
-├── inventory.R        # Main R script
-├── README.md          # Project documentation
-```
-
----
-
 ## 🗄️ Database Details
 
 ### Database Name
